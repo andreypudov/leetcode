@@ -33,4 +33,4 @@ class Solution:
                 else:
                     return current_sum
 
-        return closest_sum
+        return int(closest_sum)

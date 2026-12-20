@@ -55,6 +55,8 @@ class Solution:
             if character != " ":
                 return string[index:]
 
+        return ""
+
     def __parse(self, string: str, is_negative: bool) -> int:
         result = 0
 

@@ -7,16 +7,16 @@
 
 class Solution:
     def canConstruct(self, ransomNote: str, magazine: str) -> bool:
-        ransomNote = sorted(ransomNote)
+        ransomNoteSorted = sorted(ransomNote)
         magazineMap = sorted(magazine)
 
         r_index = 0
         m_index = 0
 
-        while r_index < len(ransomNote) and m_index < len(magazineMap):
-            if ransomNote[r_index] == magazineMap[m_index]:
+        while r_index < len(ransomNoteSorted) and m_index < len(magazineMap):
+            if ransomNoteSorted[r_index] == magazineMap[m_index]:
                 r_index += 1
 
             m_index += 1
 
-        return r_index == len(ransomNote)
+        return r_index == len(ransomNoteSorted)

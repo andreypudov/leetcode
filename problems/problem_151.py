@@ -14,4 +14,4 @@
 
 class Solution:
     def reverseWords(self, s: str) -> str:
-        pass
+        raise NotImplementedError

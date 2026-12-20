@@ -22,10 +22,11 @@ class TestCase(unittest.TestCase):
     ):
         helper = ListHelper()
 
-        head_a = helper.make_list(head_a)
-        head_b = helper.make_list(head_b)
+        list_a = helper.make_list(head_a)
+        list_b = helper.make_list(head_b)
+        assert list_a is not None and list_b is not None
 
-        expected = helper.make_list(expected)
-        actual = self.solution.getIntersectionNode(head_a, head_b)
+        expected_list = helper.make_list(expected)
+        actual = self.solution.getIntersectionNode(list_a, list_b)
 
-        self.assertTrue(helper.compare_lists(expected, actual))
+        self.assertTrue(helper.compare_lists(expected_list, actual))

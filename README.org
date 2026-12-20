@@ -35,5 +35,5 @@ python -m unittest
 *** Run specific test case
 
 #+begin_src shell
-python -m unittest -v  problems.tests.test_problem_<number>.TestCase
+python -m unittest -v problems.tests.test_problem_<number>.TestCase
 #+end_src

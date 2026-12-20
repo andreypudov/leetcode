@@ -31,15 +31,18 @@ class Solution:
             if min_index == -1:
                 break
 
-            min_node = ListNode(min_value)
+            min_node = ListNode(int(min_value))
             if head is None:
                 head = min_node
                 current = head
             else:
+                assert current is not None
                 current.next = min_node
                 current = min_node
 
-            lists[min_index] = lists[min_index].next
+            min_list = lists[min_index]
+            assert min_list is not None
+            lists[min_index] = min_list.next
             if lists[min_index] is None:
                 lists.pop(min_index)
 

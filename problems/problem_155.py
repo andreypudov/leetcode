@@ -25,10 +25,10 @@ class MinStack:
         pass
 
     def top(self) -> int:
-        pass
+        raise NotImplementedError
 
     def getMin(self) -> int:
-        pass
+        raise NotImplementedError
 
 
 # Your MinStack object will be instantiated and called as such:

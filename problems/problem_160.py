@@ -51,13 +51,17 @@ class Solution:
     def getIntersectionNode(
         self, headA: ListNode, headB: ListNode
     ) -> Optional[ListNode]:
-        headA, headB = self.__truncate_same_length(headA, headB)
+        node_a: Optional[ListNode]
+        node_b: Optional[ListNode]
+        node_a, node_b = self.__truncate_same_length(headA, headB)
 
-        while headA:
-            if self.__is_intersected(headA, headB):
-                return headA
-            headA = headA.next
-            headB = headB.next
+        while node_a and node_b:
+            if self.__is_intersected(node_a, node_b):
+                return node_a
+            node_a = node_a.next
+            node_b = node_b.next
+
+        return None
 
     def __truncate_same_length(
         self, headA: ListNode, headB: ListNode
@@ -74,12 +78,15 @@ class Solution:
 
     def __truncate_to_length(self, head: ListNode, skip: int) -> ListNode:
         while skip:
+            assert head.next is not None
             head = head.next
             skip -= 1
 
         return head
 
-    def __is_intersected(self, head_a: ListNode, head_b: ListNode) -> bool:
+    def __is_intersected(
+        self, head_a: Optional[ListNode], head_b: Optional[ListNode]
+    ) -> bool:
         while head_a and head_b:
             if head_a.val == head_b.val:
                 head_a = head_a.next
@@ -89,7 +96,7 @@ class Solution:
 
         return head_a is None and head_b is None
 
-    def __get_list_length(self, head: ListNode) -> int:
+    def __get_list_length(self, head: Optional[ListNode]) -> int:
         length = 0
 
         while head:

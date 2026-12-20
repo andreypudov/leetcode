@@ -54,6 +54,6 @@ class TestCase(unittest.TestCase):
     def hasCycle(self, head: List[int], pos: int):
         helper = ListHelper()
 
-        head = helper.make_list_with_cycle(head, pos)
+        linked_list = helper.make_list_with_cycle(head, pos)
 
-        return self.solution.hasCycle(head)
+        return self.solution.hasCycle(linked_list)

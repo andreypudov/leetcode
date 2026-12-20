@@ -1,12 +1,12 @@
 from collections import deque
-from typing import List, Optional
+from typing import List, Optional, Sequence
 
 from problems.core.tree import TreeNode
 
 
 class TreeHelper:
-    def make_tree(self, array: List[int]) -> Optional[TreeNode]:
-        if len(array) == 0:
+    def make_tree(self, array: Sequence[Optional[int]]) -> Optional[TreeNode]:
+        if len(array) == 0 or array[0] is None:
             return None
 
         root = TreeNode(array[0])
@@ -16,14 +16,18 @@ class TreeHelper:
         while queue and index < len(array):
             current = queue.popleft()
 
-            if index < len(array) and array[index] is not None:
-                current.left = TreeNode(array[index])
-                queue.append(current.left)
+            if index < len(array):
+                value = array[index]
+                if value is not None:
+                    current.left = TreeNode(value)
+                    queue.append(current.left)
             index += 1
 
-            if index < len(array) and array[index] is not None:
-                current.right = TreeNode(array[index])
-                queue.append(current.right)
+            if index < len(array):
+                value = array[index]
+                if value is not None:
+                    current.right = TreeNode(value)
+                    queue.append(current.right)
             index += 1
 
         return root
@@ -46,8 +50,8 @@ class TreeHelper:
         if not head:
             return "[]"
 
-        result = []
-        queue = deque([head])
+        result: List[Optional[int]] = []
+        queue: deque[Optional[TreeNode]] = deque([head])
 
         while queue:
             node = queue.popleft()

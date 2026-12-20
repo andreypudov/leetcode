@@ -67,3 +67,5 @@ class Solution:
 
         elif num >= 1:
             return "I" + self.intToRoman(num - 1)
+
+        return ""

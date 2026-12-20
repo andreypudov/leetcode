@@ -8,8 +8,7 @@ class ListHelper:
         if len(array) == 0:
             return None
 
-        head: ListNode
-        previous = None
+        previous: Optional[ListNode] = None
 
         for index in range(len(array) - 1, -1, -1):
             element = array[index]
@@ -17,8 +16,7 @@ class ListHelper:
 
             previous = current
 
-        head = previous
-        return head
+        return previous
 
     def make_list_with_cycle(
         self, array: List[int], cycle_from_end_to: int
@@ -37,16 +35,14 @@ class ListHelper:
             steps = length - cycle_from_end_to
             cycle_start = head
             for _ in range(steps - 1):
+                assert cycle_start.next is not None
                 cycle_start = cycle_start.next
             tail.next = cycle_start
 
         return head
 
     def make_list2(self, array: List[List[int]]) -> List[Optional[ListNode]]:
-        if len(array) == 0:
-            return None
-
-        result = []
+        result: List[Optional[ListNode]] = []
 
         for element in array:
             result.append(self.make_list(element))

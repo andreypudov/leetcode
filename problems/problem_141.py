@@ -17,13 +17,14 @@ from problems.core.list import ListNode
 
 class Solution:
     def hasCycle(self, head: Optional[ListNode]) -> bool:
-        fast = head
-        slow = head
-
         if head is None:
             return False
 
+        fast = head
+        slow = head
+
         while fast.next and fast.next.next:
+            assert slow.next is not None
             slow = slow.next
             fast = fast.next.next
 

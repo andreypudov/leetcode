@@ -34,6 +34,10 @@
 import pandas as pd
 
 
+def highest_paid(group: pd.DataFrame) -> pd.DataFrame:
+    return group[group["salary"] == group["salary"].max()]
+
+
 def department_highest_salary(
     employee: pd.DataFrame, department: pd.DataFrame
 ) -> pd.DataFrame:
@@ -45,9 +49,7 @@ def department_highest_salary(
             suffixes=("_employee", "_department"),
         )
         .groupby("departmentId")
-        .apply(
-            lambda x: x[x["salary"] == x["salary"].max()], include_groups=False
-        )
+        .apply(highest_paid)
         .reset_index(drop=True)[["name_department", "name_employee", "salary"]]
         .rename(
             columns={

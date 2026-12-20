@@ -16,14 +16,14 @@
 #       mentioned rules.
 
 from array import array
-from typing import List
+from typing import Iterable, Iterator, List
 
 
 class Solution:
     def isValidSudoku(self, board: List[List[str]]) -> bool:
         N = 9
 
-        def is_unique(numbers: memoryview) -> bool:
+        def is_unique(numbers: Iterable[int]) -> bool:
             mask = 0
             for n in numbers:
                 if n == 0:
@@ -40,7 +40,7 @@ class Solution:
         def col(j: int, mv: memoryview) -> memoryview:
             return mv[j : N * N : N]
 
-        def block(r: int, c: int, mv: memoryview) -> memoryview:
+        def block(r: int, c: int, mv: memoryview) -> Iterator[int]:
             start_row = r * 3
             start_col = c * 3
             for dr in range(3):

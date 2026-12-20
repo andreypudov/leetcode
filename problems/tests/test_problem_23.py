@@ -32,9 +32,9 @@ class TestCase(unittest.TestCase):
     ):
         helper = ListHelper()
 
-        lists = helper.make_list2(lists)
-        expected = helper.make_list(expected)
+        linked_lists = helper.make_list2(lists)
+        expected_list = helper.make_list(expected)
 
-        actual = solution.mergeKLists(lists)
+        actual = solution.mergeKLists(linked_lists)
 
-        self.assertTrue(helper.compare_lists(expected, actual))
+        self.assertTrue(helper.compare_lists(expected_list, actual))

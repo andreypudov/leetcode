@@ -6,7 +6,7 @@
 #
 # Notice that the solution set must not contain duplicate triplets.
 
-from typing import List
+from typing import List, Tuple
 
 
 class Solution:
@@ -62,7 +62,9 @@ class Solution:
 
         return list(map(list, result))
 
-    def __split(self, nums: List[int]) -> [List[int], List[int], List[int]]:
+    def __split(
+        self, nums: List[int]
+    ) -> Tuple[List[int], List[int], List[int]]:
         negatives = []
         zeros = []
         positives = []

@@ -42,6 +42,7 @@ class Solution:
                 head = ListNode(element)
                 current = head
             else:
+                assert current is not None
                 current.next = ListNode(element)
                 current = current.next
 

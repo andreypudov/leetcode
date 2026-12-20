@@ -19,11 +19,11 @@
 # - -2^31 <= dividend, divisor <= 2^31 - 1
 # - divisor != 0
 
-from typing import List, Tuple
+from typing import List, Optional, Tuple
 
 
 class Solution:
-    def divide(self, dividend: int, divisor: int) -> int:
+    def divide(self, dividend: int, divisor: int) -> Optional[int]:
         sign = -1 if (dividend < 0) ^ (divisor < 0) else 1
         dividend = self.__abs(dividend)
         divisor = self.__abs(divisor)
@@ -51,7 +51,7 @@ class Solution:
             division = 2**31 - 1
 
         if division < -(2**31):
-            division - 2**31
+            division = -(2**31)
 
         return division
 
@@ -82,6 +82,8 @@ class Solution:
             pair = stack.pop()
             if pair[0] <= dividend:
                 return pair
+
+        raise ValueError("no pair fits the dividend")
 
     def __abs(self, number: int) -> int:
         return number if number >= 0 else -number

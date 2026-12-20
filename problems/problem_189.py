@@ -8,7 +8,7 @@ from typing import List
 
 class Solution:
     def rotate(self, nums: List[int], k: int) -> None:
-        buffer = [None] * len(nums)
+        buffer = [0] * len(nums)
         length = len(nums)
         shift = k % len(nums)
 

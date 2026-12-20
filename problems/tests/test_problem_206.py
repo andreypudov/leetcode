@@ -26,8 +26,8 @@ class TestCase(unittest.TestCase):
     ):
         helper = ListHelper()
 
-        head = helper.make_list(head)
-        expected = helper.make_list(expected)
-        actual = solution.reverseList(head)
+        linked_list = helper.make_list(head)
+        expected_list = helper.make_list(expected)
+        actual = solution.reverseList(linked_list)
 
-        self.assertTrue(helper.compare_lists(expected, actual))
+        self.assertTrue(helper.compare_lists(expected_list, actual))

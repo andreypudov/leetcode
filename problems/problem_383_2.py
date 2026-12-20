@@ -10,7 +10,7 @@ from collections import Counter
 
 class Solution:
     def canConstruct(self, ransomNote: str, magazine: str) -> bool:
-        ransomNote = Counter(ransomNote)
+        ransomNoteMap = Counter(ransomNote)
         magazineMap = Counter(magazine)
 
-        return ransomNote & magazineMap == ransomNote
+        return ransomNoteMap & magazineMap == ransomNoteMap

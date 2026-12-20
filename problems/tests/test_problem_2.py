@@ -22,10 +22,10 @@ class TestCase(unittest.TestCase):
     ):
         helper = ListHelper()
 
-        l1 = helper.make_list(l1)
-        l2 = helper.make_list(l2)
+        list1 = helper.make_list(l1)
+        list2 = helper.make_list(l2)
 
-        expected = helper.make_list(expected)
-        actual = self.solution.addTwoNumbers(l1, l2)
+        expected_list = helper.make_list(expected)
+        actual = self.solution.addTwoNumbers(list1, list2)
 
-        self.assertTrue(helper.compare_lists(expected, actual))
+        self.assertTrue(helper.compare_lists(expected_list, actual))

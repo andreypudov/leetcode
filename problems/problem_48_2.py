@@ -19,7 +19,7 @@ class Solution:
         self.__transpose(matrix)
         self.__reverse(matrix)
 
-    def __transpose(selgf, matrix: List[List[int]]):
+    def __transpose(self, matrix: List[List[int]]):
         # we assume matrix is NxN
         rows = len(matrix)
 
@@ -29,7 +29,7 @@ class Solution:
                 matrix[row][column] = matrix[column][row]
                 matrix[column][row] = buffer
 
-    def __reverse(selgf, matrix: List[List[int]]):
+    def __reverse(self, matrix: List[List[int]]):
         rows = len(matrix)
 
         for row in range(0, rows):
