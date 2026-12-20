@@ -1,0 +1,7 @@
+{
+  "include": ["problems"],
+  "venvPath": ".",
+  "venv": "venv",
+  "pythonVersion": "3.15",
+  "typeCheckingMode": "basic"
+}

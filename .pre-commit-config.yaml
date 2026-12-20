@@ -1,6 +1,13 @@
 repos:
 - repo: https://github.com/astral-sh/ruff-pre-commit
-  rev: v0.15.8
+  rev: v0.17.8
   hooks:
     - id: ruff-check
     - id: ruff-format
+- repo: https://github.com/RobertCraigie/pyright-python
+  rev: v1.1.414
+  hooks:
+    - id: pyright
+      # check the whole project, not only staged files, so errors a change
+      # causes in other files are caught too
+      pass_filenames: false
