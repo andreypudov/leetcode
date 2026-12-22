@@ -46,9 +46,9 @@ class TreeHelper:
             t1.right, t2.right
         )
 
-    def to_string(self, head: Optional[TreeNode]) -> str:
+    def to_list(self, head: Optional[TreeNode]) -> List[Optional[int]]:
         if not head:
-            return "[]"
+            return []
 
         result: List[Optional[int]] = []
         queue: deque[Optional[TreeNode]] = deque([head])
@@ -65,7 +65,10 @@ class TreeHelper:
         while result and result[-1] is None:
             result.pop()
 
-        return str(result)
+        return result
 
-    def print_tree(self, t1: Optional[TreeNode]):
+    def to_string(self, head: Optional[TreeNode]) -> str:
+        return str(self.to_list(head))
+
+    def print_tree(self, t1: Optional[TreeNode]) -> None:
         print(self.to_string(t1))
