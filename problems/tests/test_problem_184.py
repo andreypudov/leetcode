@@ -7,8 +7,7 @@ from problems.problem_184 import department_highest_salary
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.employee = {
             "id": [1, 2, 3, 4, 5],
             "name": ["Joe", "Jim", "Henry", "Sam", "Max"],
@@ -29,7 +28,7 @@ class TestCase(unittest.TestCase):
             "Salary": [90000, 90000, 80000],
         }
 
-    def test_department_highest_salary(self):
+    def test_department_highest_salary(self) -> None:
         actual = department_highest_salary(
             pd.DataFrame(self.employee), pd.DataFrame(self.department)
         )

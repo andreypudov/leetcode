@@ -4,11 +4,10 @@ from problems.problem_29 import Solution
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.solution = Solution()
 
-    def test_divide(self):
+    def test_divide(self) -> None:
         self.assertEqual(self.solution.divide(10, 3), 3)
         self.assertEqual(self.solution.divide(7, -3), -2)
 

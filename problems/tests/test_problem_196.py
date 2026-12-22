@@ -7,8 +7,7 @@ from problems.problem_196 import delete_duplicate_emails
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.person = {
             "id": [1, 2, 3],
             "email": [
@@ -22,7 +21,7 @@ class TestCase(unittest.TestCase):
             "email": ["john@example.com", "bob@example.com"],
         }
 
-    def test_delete_duplicate_emails(self):
+    def test_delete_duplicate_emails(self) -> None:
         actual = pd.DataFrame(self.person)
         delete_duplicate_emails(actual)
         expected = pd.DataFrame(self.expected)

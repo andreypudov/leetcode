@@ -7,8 +7,7 @@ from problems.problem_607 import sales_person
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.sales_person = {
             "sales_id": [1, 2, 3, 4, 5],
             "name": ["John", "Amy", "Mark", "Pam", "Alex"],
@@ -37,7 +36,7 @@ class TestCase(unittest.TestCase):
             "name": ["Amy", "Mark", "Alex"],
         }
 
-    def test_sales_person(self):
+    def test_sales_person(self) -> None:
         actual = sales_person(
             pd.DataFrame(self.sales_person),
             pd.DataFrame(self.company),

@@ -7,8 +7,7 @@ from problems.problem_1741 import total_time
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.employees = {
             "emp_id": [1, 1, 1, 2, 2],
             "event_day": [
@@ -27,7 +26,7 @@ class TestCase(unittest.TestCase):
             "total_time": [173, 30, 41, 27],
         }
 
-    def test_total_time(self):
+    def test_total_time(self) -> None:
         actual = total_time(pd.DataFrame(self.employees))
         expected = pd.DataFrame(self.expected)
         assert_frame_equal(

@@ -7,8 +7,7 @@ from problems.problem_1527 import find_patients
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.patients = {
             "patient_id": [1, 2, 3, 4, 5],
             "patient_name": [
@@ -38,7 +37,7 @@ class TestCase(unittest.TestCase):
             ],
         }
 
-    def test_find_patients(self):
+    def test_find_patients(self) -> None:
         actual = find_patients(pd.DataFrame(self.patients))
         expected = pd.DataFrame(self.expected)
         assert_frame_equal(

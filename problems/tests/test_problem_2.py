@@ -5,11 +5,10 @@ from problems.problem_2 import Solution
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.solution = Solution()
 
-    def test_addTwoNumbers(self):
+    def test_addTwoNumbers(self) -> None:
         self.__add_two_numbers([2, 4, 3], [5, 6, 4], [7, 0, 8])
         self.__add_two_numbers([0], [0], [0])
         self.__add_two_numbers(
@@ -18,7 +17,7 @@ class TestCase(unittest.TestCase):
 
     def __add_two_numbers(
         self, l1: list[int], l2: list[int], expected: list[int]
-    ):
+    ) -> None:
         helper = ListHelper()
 
         list1 = helper.make_list(l1)

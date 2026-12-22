@@ -7,8 +7,7 @@ from problems.problem_511 import game_analysis
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.activity = {
             "player_id": [1, 1, 2, 3, 3],
             "device_id": [2, 2, 3, 1, 4],
@@ -30,7 +29,7 @@ class TestCase(unittest.TestCase):
             ],
         }
 
-    def test_game_analysis(self):
+    def test_game_analysis(self) -> None:
         actual = game_analysis(pd.DataFrame(self.activity))
         expected = pd.DataFrame(self.expected)
         assert_frame_equal(actual, expected)

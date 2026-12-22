@@ -4,11 +4,10 @@ from problems.problem_125 import Solution
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.solution = Solution()
 
-    def test_isPalindrome(self):
+    def test_isPalindrome(self) -> None:
         self.assertTrue(
             self.solution.isPalindrome("A man, a plan, a canal: Panama")
         )

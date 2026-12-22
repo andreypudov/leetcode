@@ -4,11 +4,10 @@ from problems.problem_6 import Solution
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.solution = Solution()
 
-    def test_twoSum(self):
+    def test_twoSum(self) -> None:
         self.assertEqual(
             self.solution.convert("PAYPALISHIRING", 3), "PAHNAPLSIIGYIR"
         )

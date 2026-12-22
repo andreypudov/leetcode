@@ -7,8 +7,7 @@ from problems.problem_1050 import actors_and_directors
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.views = {
             "actor_id": [1, 1, 1, 1, 1, 2, 2],
             "director_id": [1, 1, 1, 2, 2, 1, 1],
@@ -20,7 +19,7 @@ class TestCase(unittest.TestCase):
             "director_id": [1],
         }
 
-    def test_actors_and_directors(self):
+    def test_actors_and_directors(self) -> None:
         actual = actors_and_directors(pd.DataFrame(self.views))
         expected = pd.DataFrame(self.expected)
         assert_frame_equal(actual, expected)

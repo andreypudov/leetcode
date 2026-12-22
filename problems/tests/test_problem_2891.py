@@ -7,8 +7,7 @@ from problems.problem_2891 import findHeavyAnimals
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.animals = {
             "name": [
                 "Tatiana",
@@ -38,7 +37,7 @@ class TestCase(unittest.TestCase):
             ],
         }
 
-    def test_findHeavyAnimals(self):
+    def test_findHeavyAnimals(self) -> None:
         actual = findHeavyAnimals(pd.DataFrame(self.animals))
         expected = pd.DataFrame(self.expected)
         assert_frame_equal(

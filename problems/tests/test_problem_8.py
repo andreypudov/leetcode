@@ -4,11 +4,10 @@ from problems.problem_8 import Solution
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.solution = Solution()
 
-    def test_findMedianSortedArrays(self):
+    def test_findMedianSortedArrays(self) -> None:
         self.assertEqual(self.solution.myAtoi("42"), 42)
         self.assertEqual(self.solution.myAtoi("   -42"), -42)
         self.assertEqual(self.solution.myAtoi(" -042"), -42)

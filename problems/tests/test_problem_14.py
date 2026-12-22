@@ -4,11 +4,10 @@ from problems.problem_14 import Solution
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.solution = Solution()
 
-    def test_longestCommonPrefix(self):
+    def test_longestCommonPrefix(self) -> None:
         self.assertEqual(
             self.solution.longestCommonPrefix(["flower", "flow", "flight"]),
             "fl",

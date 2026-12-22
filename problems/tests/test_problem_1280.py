@@ -7,8 +7,7 @@ from problems.problem_1280 import students_and_examinations
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.students = {
             "student_id": [1, 2, 13, 6],
             "student_name": ["Alice", "Bob", "John", "Alex"],
@@ -78,7 +77,7 @@ class TestCase(unittest.TestCase):
             ],
         }
 
-    def test_students_and_examinations(self):
+    def test_students_and_examinations(self) -> None:
         actual = students_and_examinations(
             pd.DataFrame(self.students),
             pd.DataFrame(self.subjects),

@@ -4,11 +4,10 @@ from problems.problem_217 import Solution
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.solution = Solution()
 
-    def test_containsDuplicate(self):
+    def test_containsDuplicate(self) -> None:
         self.assertTrue(self.solution.containsDuplicate([1, 2, 3, 1]))
         self.assertFalse(self.solution.containsDuplicate([1, 2, 3, 4]))
         self.assertTrue(

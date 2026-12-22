@@ -7,8 +7,7 @@ from problems.problem_596 import find_classes
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.courses = {
             "student": ["A", "B", "C", "D", "E", "F", "G", "H", "I"],
             "class": [
@@ -27,7 +26,7 @@ class TestCase(unittest.TestCase):
             "class": ["Math"],
         }
 
-    def test_find_classes(self):
+    def test_find_classes(self) -> None:
         actual = find_classes(pd.DataFrame(self.courses))
         expected = pd.DataFrame(self.expected)
         assert_frame_equal(actual, expected)

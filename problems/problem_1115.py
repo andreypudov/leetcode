@@ -33,7 +33,7 @@ from threading import Event
 
 
 class FooBar:
-    def __init__(self, n):
+    def __init__(self, n: int) -> None:
         self.n = n
         self.can_bar = Event()
         self.can_bar.clear()

@@ -7,8 +7,7 @@ from problems.problem_2889 import pivotTable
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.weather = {
             "city": [
                 "Jacksonville",
@@ -42,7 +41,7 @@ class TestCase(unittest.TestCase):
             "Jacksonville": [5, 23, 13, 38, 34],
         }
 
-    def test_pivotTable(self):
+    def test_pivotTable(self) -> None:
         actual = pivotTable(pd.DataFrame(self.weather))
         expected = pd.DataFrame(self.expected)
         assert_frame_equal(

@@ -7,8 +7,7 @@ from problems.problem_2890 import meltTable
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.report = {
             "product": [
                 "Umbrella",
@@ -55,7 +54,7 @@ class TestCase(unittest.TestCase):
             "sales": [417, 800, 224, 936, 379, 93, 611, 875],
         }
 
-    def test_meltTable(self):
+    def test_meltTable(self) -> None:
         actual = meltTable(pd.DataFrame(self.report))
         expected = pd.DataFrame(self.expected)
         assert_frame_equal(

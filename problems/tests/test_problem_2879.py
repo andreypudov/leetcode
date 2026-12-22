@@ -7,8 +7,7 @@ from problems.problem_2879 import selectFirstRows
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.employees = {
             "employee_id": [3, 90, 9, 60, 49, 43],
             "name": [
@@ -44,7 +43,7 @@ class TestCase(unittest.TestCase):
             "salary": [48675, 11096, 33805],
         }
 
-    def test_selectFirstRows(self):
+    def test_selectFirstRows(self) -> None:
         actual = selectFirstRows(pd.DataFrame(self.employees))
         expected = pd.DataFrame(self.expected)
         assert_frame_equal(

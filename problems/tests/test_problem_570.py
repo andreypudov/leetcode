@@ -7,8 +7,7 @@ from problems.problem_570 import find_managers
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.scores = {
             "id": [101, 102, 103, 104, 105, 106],
             "name": ["John", "Dan", "James", "Amy", "Anne", "Ron"],
@@ -19,7 +18,7 @@ class TestCase(unittest.TestCase):
             "name": ["John"],
         }
 
-    def test_find_managers(self):
+    def test_find_managers(self) -> None:
         actual = find_managers(pd.DataFrame(self.scores))
         expected = pd.DataFrame(self.expected)
         assert_frame_equal(

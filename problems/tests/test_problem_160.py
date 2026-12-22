@@ -5,11 +5,10 @@ from problems.problem_160 import Solution
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.solution = Solution()
 
-    def test_getIntersectionNode(self):
+    def test_getIntersectionNode(self) -> None:
         self.getIntersectionNode(
             [4, 1, 8, 4, 5], [5, 6, 1, 8, 4, 5], [1, 8, 4, 5]
         )
@@ -18,7 +17,7 @@ class TestCase(unittest.TestCase):
 
     def getIntersectionNode(
         self, head_a: list[int], head_b: list[int], expected: list[int]
-    ):
+    ) -> None:
         helper = ListHelper()
 
         list_a = helper.make_list(head_a)

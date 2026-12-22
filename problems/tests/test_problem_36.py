@@ -6,13 +6,12 @@ from problems.problem_36_3 import Solution as Solution3
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.solution_1 = Solution1()
         self.solution_2 = Solution2()
         self.solution_3 = Solution3()
 
-    def test_isValidSudoku(self):
+    def test_isValidSudoku(self) -> None:
         for solution in [self.solution_1, self.solution_2, self.solution_3]:
             self.assertEqual(
                 solution.isValidSudoku(

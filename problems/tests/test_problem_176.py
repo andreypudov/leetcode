@@ -7,8 +7,7 @@ from problems.problem_176 import second_highest_salary
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.employee = {
             "id": [1, 2, 3],
             "salary": [100, 200, 300],
@@ -17,7 +16,7 @@ class TestCase(unittest.TestCase):
             "SecondHighestSalary": [200],
         }
 
-    def test_second_highest_salary(self):
+    def test_second_highest_salary(self) -> None:
         actual = second_highest_salary(pd.DataFrame(self.employee))
         expected = pd.DataFrame(self.expected)
         assert_frame_equal(

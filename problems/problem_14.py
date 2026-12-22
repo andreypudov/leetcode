@@ -22,7 +22,7 @@ class Solution:
 
         return same_str
 
-    def __is_same_symbol(self, index, strs):
+    def __is_same_symbol(self, index: int, strs: list[str]) -> bool:
         symbol = strs[0][index]
 
         for string in strs:

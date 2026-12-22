@@ -66,14 +66,14 @@ class ListHelper:
 
         return result
 
-    def print_list(self, head: ListNode | None, end: str = "\n"):
+    def print_list(self, head: ListNode | None, end: str = "\n") -> None:
         print("[", end=" ")
         while head:
             print(head.val, end=" ")
             head = head.next
         print("]", end=end)
 
-    def print_list2(self, lists: list[ListNode | None]):
+    def print_list2(self, lists: list[ListNode | None]) -> None:
         if lists is None:
             print("[ ]")
             return

@@ -5,11 +5,10 @@ from problems.problem_141 import Solution
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.solution = Solution()
 
-    def test_hasCycle(self):
+    def test_hasCycle(self) -> None:
         self.assertTrue(self.hasCycle([3, 2, 0, -4], 1))
         self.assertTrue(self.hasCycle([1, 2], 0))
         self.assertFalse(self.hasCycle([1], -1))
@@ -50,7 +49,7 @@ class TestCase(unittest.TestCase):
             )
         )
 
-    def hasCycle(self, head: list[int], pos: int):
+    def hasCycle(self, head: list[int], pos: int) -> bool:
         helper = ListHelper()
 
         linked_list = helper.make_list_with_cycle(head, pos)

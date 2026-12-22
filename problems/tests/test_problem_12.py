@@ -4,11 +4,10 @@ from problems.problem_12 import Solution
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.solution = Solution()
 
-    def test_intToRoman(self):
+    def test_intToRoman(self) -> None:
         self.assertEqual(self.solution.intToRoman(3), "III")
         self.assertEqual(self.solution.intToRoman(58), "LVIII")
         self.assertEqual(self.solution.intToRoman(1994), "MCMXCIV")

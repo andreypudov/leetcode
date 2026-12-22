@@ -4,11 +4,10 @@ from problems.problem_28 import Solution
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.solution = Solution()
 
-    def test_strStr(self):
+    def test_strStr(self) -> None:
         self.assertEqual(self.solution.strStr("sadbutsad", "sad"), 0)
         self.assertEqual(self.solution.strStr("leetcode", "leeto"), -1)
         self.assertEqual(self.solution.strStr("aaaaa", "a"), 0)

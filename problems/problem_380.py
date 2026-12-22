@@ -20,7 +20,7 @@ import random
 
 
 class RandomizedSet:
-    def __init__(self):
+    def __init__(self) -> None:
         self.items = list()
         self.positions = dict()
         self.rng = random.Random(42)

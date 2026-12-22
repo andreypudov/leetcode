@@ -4,11 +4,10 @@ from problems.problem_58 import Solution
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.solution = Solution()
 
-    def test_lengthOfLastWord(self):
+    def test_lengthOfLastWord(self) -> None:
         self.assertEqual(self.solution.lengthOfLastWord("Hello World"), 5)
         self.assertEqual(
             self.solution.lengthOfLastWord("   fly me   to   the moon  "), 4

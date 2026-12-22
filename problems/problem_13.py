@@ -84,7 +84,7 @@ class Solution:
 
         return number
 
-    def __get_next_token(self, s, pos):
+    def __get_next_token(self, s: str, pos: int) -> str:
         length = len(s)
 
         if length - pos >= 2:

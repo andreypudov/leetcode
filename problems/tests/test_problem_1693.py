@@ -7,8 +7,7 @@ from problems.problem_1693 import daily_leads_and_partners
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.daily_sales = {
             "date_id": [
                 pd.Timestamp("2020-12-8"),
@@ -49,7 +48,7 @@ class TestCase(unittest.TestCase):
             "unique_partners": [2, 2, 2, 3],
         }
 
-    def test_daily_leads_and_partners(self):
+    def test_daily_leads_and_partners(self) -> None:
         actual = daily_leads_and_partners(pd.DataFrame(self.daily_sales))
         expected = pd.DataFrame(self.expected)
         assert_frame_equal(actual, expected)

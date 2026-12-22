@@ -7,8 +7,7 @@ from problems.problem_2886 import changeDatatype
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.students = {
             "id": [1, 2],
             "name": ["Ava", "Kate"],
@@ -22,7 +21,7 @@ class TestCase(unittest.TestCase):
             "grade": [73, 87],
         }
 
-    def test_changeDatatype(self):
+    def test_changeDatatype(self) -> None:
         actual = changeDatatype(pd.DataFrame(self.students))
         expected = pd.DataFrame(self.expected)
         assert_frame_equal(

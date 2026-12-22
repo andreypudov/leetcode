@@ -7,8 +7,7 @@ from problems.problem_1907 import count_salary_categories
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.scores = {
             "account_id": [3, 2, 8, 6],
             "income": [108939, 12747, 87709, 91796],
@@ -18,7 +17,7 @@ class TestCase(unittest.TestCase):
             "accounts_count": [1, 0, 3],
         }
 
-    def test_count_salary_categories(self):
+    def test_count_salary_categories(self) -> None:
         actual = count_salary_categories(pd.DataFrame(self.scores))
         expected = pd.DataFrame(self.expected)
         assert_frame_equal(

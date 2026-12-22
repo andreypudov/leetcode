@@ -5,18 +5,17 @@ from problems.problem_21 import Solution
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.solution = Solution()
 
-    def test_mergeTwoLists(self):
+    def test_mergeTwoLists(self) -> None:
         self.__mergeTwoLists([1, 2, 4], [1, 3, 4], [1, 1, 2, 3, 4, 4])
         self.__mergeTwoLists([], [], [])
         self.__mergeTwoLists([], [0], [0])
 
     def __mergeTwoLists(
         self, l1: list[int], l2: list[int], expected: list[int]
-    ):
+    ) -> None:
         helper = ListHelper()
 
         list1 = helper.make_list(l1)

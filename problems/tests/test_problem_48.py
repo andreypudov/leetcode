@@ -5,12 +5,11 @@ from problems.problem_48_2 import Solution as Solution2
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.solution_1 = Solution1()
         self.solution_2 = Solution2()
 
-    def test_rotate(self):
+    def test_rotate(self) -> None:
         for solution in [self.solution_1, self.solution_2]:
             self.__rotate(
                 solution,
@@ -24,7 +23,10 @@ class TestCase(unittest.TestCase):
             )
 
     def __rotate(
-        self, solution, matrix: list[list[int]], expected: list[list[int]]
-    ):
+        self,
+        solution: Solution1 | Solution2,
+        matrix: list[list[int]],
+        expected: list[list[int]],
+    ) -> None:
         solution.rotate(matrix)
         self.assertEqual(matrix, expected)

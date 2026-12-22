@@ -4,11 +4,10 @@ from problems.problem_10 import Solution, Token
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.solution = Solution()
 
-    def test_isMatchs(self):
+    def test_isMatchs(self) -> None:
         self.assertTrue(self.solution.isMatch("aa", "a*"))
         self.assertFalse(self.solution.isMatch("aa", "a"))
         self.assertTrue(self.solution.isMatch("ab", ".*"))
@@ -32,7 +31,7 @@ class TestCase(unittest.TestCase):
         )
         self.assertTrue(self.solution.isMatch("baba", "b*.*"))
 
-    def test_tokenize(self):
+    def test_tokenize(self) -> None:
         self.assertEqual(self.solution.tokenize("a"), [Token("a", False)])
         self.assertEqual(self.solution.tokenize("a*"), [Token("a", True)])
         self.assertEqual(self.solution.tokenize(".*"), [Token(".", True)])

@@ -7,8 +7,7 @@ from problems.problem_2877 import createDataframe
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.student_data = [
             [1, 15],
             [2, 11],
@@ -20,7 +19,7 @@ class TestCase(unittest.TestCase):
             "age": [15, 11, 11, 20],
         }
 
-    def test_createDataframe(self):
+    def test_createDataframe(self) -> None:
         actual = createDataframe(self.student_data)
         expected = pd.DataFrame(self.expected)
         assert_frame_equal(

@@ -7,8 +7,7 @@ from problems.problem_2888 import concatenateTables
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.df1 = {
             "student_id": [1, 2, 3, 4],
             "name": ["Mason", "Ava", "Taylor", "Georgia"],
@@ -25,7 +24,7 @@ class TestCase(unittest.TestCase):
             "age": [8, 6, 15, 17, 7, 7],
         }
 
-    def test_concatenateTables(self):
+    def test_concatenateTables(self) -> None:
         actual = concatenateTables(
             pd.DataFrame(self.df1), pd.DataFrame(self.df2)
         )

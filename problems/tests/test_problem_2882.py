@@ -7,8 +7,7 @@ from problems.problem_2882 import dropDuplicateEmails
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.customers = {
             "customer_id": [1, 2, 3, 4, 5, 6],
             "name": ["Ella", "David", "Zachary", "Alice", "Finn", "Violet"],
@@ -33,7 +32,7 @@ class TestCase(unittest.TestCase):
             ],
         }
 
-    def test_dropDuplicateEmails(self):
+    def test_dropDuplicateEmails(self) -> None:
         actual = dropDuplicateEmails(pd.DataFrame(self.customers))
         expected = pd.DataFrame(self.expected)
         assert_frame_equal(

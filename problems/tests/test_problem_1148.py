@@ -7,8 +7,7 @@ from problems.problem_1148 import article_views
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.views = {
             "article_id": [1, 1, 2, 2, 4, 3, 3],
             "author_id": [3, 3, 7, 7, 7, 4, 4],
@@ -27,7 +26,7 @@ class TestCase(unittest.TestCase):
             "id": [4, 7],
         }
 
-    def test_article_views(self):
+    def test_article_views(self) -> None:
         actual = article_views(pd.DataFrame(self.views))
         expected = pd.DataFrame(self.expected)
         assert_frame_equal(

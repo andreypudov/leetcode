@@ -46,8 +46,7 @@ class Solution:
             for dr in range(3):
                 row_start = (start_row + dr) * N + start_col
                 row_view = mv[row_start : row_start + 3]
-                for x in row_view:
-                    yield x
+                yield from row_view
 
         flat = [0 if ch == "." else int(ch) for row in board for ch in row]
         buffer = array("b", flat)

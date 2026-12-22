@@ -6,12 +6,11 @@ from problems.protocols.problem_88 import Solution
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.solution_1 = Solution1()
         self.solution_2 = Solution2()
 
-    def test_merge(self):
+    def test_merge(self) -> None:
         for solution in [self.solution_1, self.solution_2]:
             self.__merge(
                 solution,
@@ -40,6 +39,6 @@ class TestCase(unittest.TestCase):
         nums2: list[int],
         n: int,
         expected: list[int],
-    ):
+    ) -> None:
         solution.merge(nums1, m, nums2, n)
         self.assertEqual(nums1, expected)

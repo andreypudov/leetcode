@@ -7,8 +7,7 @@ from problems.problem_1873 import calculate_special_bonus
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.employees = {
             "employee_id": [2, 3, 7, 8, 9],
             "name": ["Meir", "Michael", "Addilyn", "Juan", "Kannon"],
@@ -19,7 +18,7 @@ class TestCase(unittest.TestCase):
             "bonus": [0, 0, 7400, 0, 7700],
         }
 
-    def test_calculate_special_bonus(self):
+    def test_calculate_special_bonus(self) -> None:
         actual = calculate_special_bonus(pd.DataFrame(self.employees))
         expected = pd.DataFrame(self.expected)
         assert_frame_equal(actual, expected)

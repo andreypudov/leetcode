@@ -4,7 +4,7 @@ from problems.problem_380 import RandomizedSet
 
 
 class TestCase(unittest.TestCase):
-    def test_getRandom(self):
+    def test_getRandom(self) -> None:
         randomizedSet = RandomizedSet()
         self.assertTrue(randomizedSet.insert(1))
         self.assertFalse(randomizedSet.remove(2))
@@ -14,7 +14,7 @@ class TestCase(unittest.TestCase):
         self.assertFalse(randomizedSet.insert(2))
         self.assertEqual(randomizedSet.getRandom(), 2)
 
-    def test_getRandom2(self):
+    def test_getRandom2(self) -> None:
         randomizedSet = RandomizedSet()
         self.assertFalse(randomizedSet.remove(0))
         self.assertFalse(randomizedSet.remove(0))

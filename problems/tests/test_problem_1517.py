@@ -7,8 +7,7 @@ from problems.problem_1517 import valid_emails
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.users = {
             "user_id": [1, 2, 3, 4, 5, 6, 7],
             "name": [
@@ -40,7 +39,7 @@ class TestCase(unittest.TestCase):
             ],
         }
 
-    def test_valid_emails(self):
+    def test_valid_emails(self) -> None:
         actual = valid_emails(pd.DataFrame(self.users))
         expected = pd.DataFrame(self.expected)
         assert_frame_equal(

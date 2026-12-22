@@ -8,13 +8,12 @@ from problems.protocols.problem_206 import Solution
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.solution_1 = Solution1()
         self.solution_2 = Solution2()
         self.solution_3 = Solution3()
 
-    def test_reverseList(self):
+    def test_reverseList(self) -> None:
         for solution in [self.solution_1, self.solution_2, self.solution_3]:
             self.reverseList(solution, [1, 2, 3, 4, 5], [5, 4, 3, 2, 1])
             self.reverseList(solution, [1, 2], [2, 1])
@@ -22,7 +21,7 @@ class TestCase(unittest.TestCase):
 
     def reverseList(
         self, solution: Solution, head: list[int], expected: list[int]
-    ):
+    ) -> None:
         helper = ListHelper()
 
         linked_list = helper.make_list(head)

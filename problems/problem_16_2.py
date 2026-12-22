@@ -14,7 +14,7 @@ class Solution:
 
         return self.__k_sum_closest(nums, 3, target)
 
-    def __k_sum_closest(self, nums, k, target):
+    def __k_sum_closest(self, nums: list[int], k: int, target: int) -> int:
         # the number of elements is the same as the expected sum length
         if k == len(nums):
             return sum(nums[:k])

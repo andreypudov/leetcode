@@ -7,12 +7,11 @@ from problems.protocols.problem_23 import Solution
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.solution_1 = Solution1()
         self.solution_2 = Solution2()
 
-    def test_mergeKLists(self):
+    def test_mergeKLists(self) -> None:
         for solution in [self.solution_1, self.solution_2]:
             self.__merge_k_lists(
                 solution,
@@ -28,7 +27,7 @@ class TestCase(unittest.TestCase):
         solution: Solution,
         lists: list[list[int]],
         expected: list[int],
-    ):
+    ) -> None:
         helper = ListHelper()
 
         linked_lists = helper.make_list2(lists)

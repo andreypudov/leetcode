@@ -6,8 +6,7 @@ from problems.problem_2878 import getDataframeSize
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.players = {
             "player_id": [846, 749, 155, 583, 388, 883, 355, 247, 761, 642],
             "name": [
@@ -50,6 +49,6 @@ class TestCase(unittest.TestCase):
         }
         self.expected = [10, 5]
 
-    def test_getDataframeSize(self):
+    def test_getDataframeSize(self) -> None:
         actual = getDataframeSize(pd.DataFrame(self.players))
         self.assertEqual(actual, self.expected)

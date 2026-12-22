@@ -6,13 +6,12 @@ from problems.problem_42_3 import Solution as Solution3
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.solution_1 = Solution1()
         self.solution_2 = Solution2()
         self.solution_3 = Solution3()
 
-    def test_trap(self):
+    def test_trap(self) -> None:
         for solution in [self.solution_1, self.solution_2, self.solution_3]:
             self.assertEqual(
                 solution.trap([0, 1, 0, 2, 1, 0, 1, 3, 2, 1, 2, 1]), 6

@@ -4,10 +4,9 @@ from problems.problem_392 import Solution
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.solution = Solution()
 
-    def test_isSubsequence(self):
+    def test_isSubsequence(self) -> None:
         self.assertTrue(self.solution.isSubsequence("abc", "ahbgdc"))
         self.assertFalse(self.solution.isSubsequence("axc", "ahbgdc"))

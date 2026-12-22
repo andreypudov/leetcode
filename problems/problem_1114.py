@@ -29,7 +29,7 @@ from threading import Lock
 
 
 class Foo:
-    def __init__(self):
+    def __init__(self) -> None:
         self.first_job_done = Lock()
         self.second_job_done = Lock()
         self.first_job_done.acquire()

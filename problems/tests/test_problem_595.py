@@ -7,8 +7,7 @@ from problems.problem_595 import big_countries
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.world = {
             "name": ["Afghanistan", "Albania", "Algeria", "Andorra", "Angola"],
             "continent": ["Asia", "Europe", "Africa", "Europe", "Africa"],
@@ -28,7 +27,7 @@ class TestCase(unittest.TestCase):
             "area": [652230, 2381741],
         }
 
-    def test_big_countries(self):
+    def test_big_countries(self) -> None:
         actual = big_countries(pd.DataFrame(self.world))
         expected = pd.DataFrame(self.expected)
         assert_frame_equal(

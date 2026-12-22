@@ -5,15 +5,14 @@ from problems.problem_100 import Solution
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.solution = Solution()
 
-    def test_isSameTree(self):
+    def test_isSameTree(self) -> None:
         self.assertTrue(self.__isSameTree([1, 2, 3], [1, 2, 3]))
         self.assertFalse(self.__isSameTree([1, 2], [1, None, 2]))
 
-    def __isSameTree(self, p: list[int | None], q: list[int | None]):
+    def __isSameTree(self, p: list[int | None], q: list[int | None]) -> bool:
         helper = TreeHelper()
 
         tree_p = helper.make_tree(p)

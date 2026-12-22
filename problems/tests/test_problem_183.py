@@ -7,8 +7,7 @@ from problems.problem_183 import find_customers
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.customers = {
             "id": [1, 2, 3, 4],
             "name": ["Joe", "Henry", "Sam", "Max"],
@@ -21,7 +20,7 @@ class TestCase(unittest.TestCase):
             "Customers": ["Henry", "Max"],
         }
 
-    def test_find_customers(self):
+    def test_find_customers(self) -> None:
         actual = find_customers(
             pd.DataFrame(self.customers), pd.DataFrame(self.orders)
         )

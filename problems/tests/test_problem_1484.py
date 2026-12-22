@@ -7,8 +7,7 @@ from problems.problem_1484 import categorize_products
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.activities = {
             "sell_date": [
                 pd.Timestamp("2020-05-30"),
@@ -43,7 +42,7 @@ class TestCase(unittest.TestCase):
             ],
         }
 
-    def test_categorize_products(self):
+    def test_categorize_products(self) -> None:
         actual = categorize_products(pd.DataFrame(self.activities))
         expected = pd.DataFrame(self.expected)
         assert_frame_equal(actual, expected)

@@ -4,11 +4,10 @@ from problems.problem_27 import Solution
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.solution = Solution()
 
-    def test_removeElement(self):
+    def test_removeElement(self) -> None:
         self.__removeElement([3, 2, 2, 3], 3, [2, 2, 2, 3], 2)
         self.__removeElement(
             [0, 1, 2, 2, 3, 0, 4, 2], 2, [0, 1, 3, 0, 4, 0, 4, 2], 5

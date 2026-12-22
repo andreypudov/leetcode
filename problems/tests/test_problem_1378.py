@@ -7,8 +7,7 @@ from problems.problem_1378 import replace_employee_id
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.employees = {
             "id": [1, 7, 11, 90, 3],
             "name": ["Alice", "Bob", "Meir", "Winston", "Jonathan"],
@@ -22,7 +21,7 @@ class TestCase(unittest.TestCase):
             "name": ["Alice", "Bob", "Meir", "Winston", "Jonathan"],
         }
 
-    def test_replace_employee_id(self):
+    def test_replace_employee_id(self) -> None:
         actual = replace_employee_id(
             pd.DataFrame(self.employees), pd.DataFrame(self.employee_uni)
         )

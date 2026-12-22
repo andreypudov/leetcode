@@ -15,7 +15,7 @@
 
 
 class MinStack:
-    def __init__(self):
+    def __init__(self) -> None:
         pass
 
     def push(self, val: int) -> None:

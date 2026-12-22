@@ -4,11 +4,10 @@ from problems.problem_122 import Solution
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.solution = Solution()
 
-    def test_climbStairs(self):
+    def test_climbStairs(self) -> None:
         self.assertEqual(
             self.solution.maxProfit([7, 1, 4, 5, 3, 4, 5, 6, 5, 4]), 7
         )  # 5-1=4, 6-3=3

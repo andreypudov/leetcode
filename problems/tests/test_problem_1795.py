@@ -7,8 +7,7 @@ from problems.problem_1795 import rearrange_products_table
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.products = {
             "product_id": [0, 1],
             "store1": [95, 70],
@@ -21,7 +20,7 @@ class TestCase(unittest.TestCase):
             "price": [95.0, 100.0, 105.0, 70.0, 80.0],
         }
 
-    def test_rearrange_products_table(self):
+    def test_rearrange_products_table(self) -> None:
         actual = rearrange_products_table(pd.DataFrame(self.products))
         expected = pd.DataFrame(self.expected)
         assert_frame_equal(

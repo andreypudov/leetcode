@@ -7,8 +7,7 @@ from problems.problem_2885 import renameColumns
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.students = {
             "id": [1, 2, 3, 4, 5],
             "first": ["Mason", "Ava", "Taylor", "Georgia", "Thomas"],
@@ -22,7 +21,7 @@ class TestCase(unittest.TestCase):
             "age_in_years": [6, 7, 16, 18, 10],
         }
 
-    def test_renameColumns(self):
+    def test_renameColumns(self) -> None:
         actual = renameColumns(pd.DataFrame(self.students))
         expected = pd.DataFrame(self.expected)
         assert_frame_equal(

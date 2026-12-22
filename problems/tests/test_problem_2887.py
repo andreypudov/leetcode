@@ -7,8 +7,7 @@ from problems.problem_2887 import fillMissingValues
 
 
 class TestCase(unittest.TestCase):
-    def __init__(self, *args, **kwargs):
-        super(TestCase, self).__init__(*args, **kwargs)
+    def setUp(self) -> None:
         self.products = {
             "name": ["Wristwatch", "WirelessEarbuds", "GolfClubs", "Printer"],
             "quantity": [None, None, 779, 849],
@@ -20,7 +19,7 @@ class TestCase(unittest.TestCase):
             "price": [135, 821, 9319, 3051],
         }
 
-    def test_fillMissingValues(self):
+    def test_fillMissingValues(self) -> None:
         actual = fillMissingValues(pd.DataFrame(self.products))
         expected = pd.DataFrame(self.expected)
         assert_frame_equal(
