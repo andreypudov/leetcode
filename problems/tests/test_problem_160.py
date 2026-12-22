@@ -1,5 +1,4 @@
 import unittest
-from typing import List
 
 from problems.helpers.list import ListHelper
 from problems.problem_160 import Solution
@@ -18,7 +17,7 @@ class TestCase(unittest.TestCase):
         self.getIntersectionNode([2, 6, 4], [1, 5], [])
 
     def getIntersectionNode(
-        self, head_a: List[int], head_b: List[int], expected: List[int]
+        self, head_a: list[int], head_b: list[int], expected: list[int]
     ):
         helper = ListHelper()
 

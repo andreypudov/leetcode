@@ -10,11 +10,8 @@
 # - strs[i] consists of only lowercase English letters.
 
 
-from typing import List
-
-
 class Solution:
-    def longestCommonPrefix(self, strs: List[str]) -> str:
+    def longestCommonPrefix(self, strs: list[str]) -> str:
         first_str = strs[0]
         same_str = ""
 

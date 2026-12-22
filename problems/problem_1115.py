@@ -28,8 +28,8 @@
 # - 1 <= n <= 1000
 
 
+from collections.abc import Callable
 from threading import Event
-from typing import Callable
 
 
 class FooBar:
@@ -40,7 +40,7 @@ class FooBar:
         self.can_foo = Event()
         self.can_foo.set()
 
-    def foo(self, print_foo: "Callable[[], None]") -> None:
+    def foo(self, print_foo: Callable[[], None]) -> None:
         for _ in range(self.n):
             self.can_foo.wait()
             # printFoo() outputs "foo". Do not change or remove this line.
@@ -48,7 +48,7 @@ class FooBar:
             self.can_foo.clear()
             self.can_bar.set()
 
-    def bar(self, print_bar: "Callable[[], None]") -> None:
+    def bar(self, print_bar: Callable[[], None]) -> None:
         for _ in range(self.n):
             self.can_bar.wait()
             # printBar() outputs "bar". Do not change or remove this line.

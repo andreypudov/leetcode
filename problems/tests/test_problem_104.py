@@ -1,5 +1,4 @@
 import unittest
-from typing import List, Optional
 
 from problems.helpers.tree import TreeHelper
 from problems.problem_104 import Solution
@@ -14,7 +13,7 @@ class TestCase(unittest.TestCase):
         self.__maxDepth([3, 9, 20, None, None, 15, 7], 3)
         self.__maxDepth([1, None, 2], 2)
 
-    def __maxDepth(self, root: List[Optional[int]], expected: int):
+    def __maxDepth(self, root: list[int | None], expected: int):
         helper = TreeHelper()
 
         tree = helper.make_tree(root)

@@ -16,11 +16,11 @@
 #       mentioned rules.
 
 from array import array
-from typing import Iterable, Iterator, List
+from collections.abc import Iterable, Iterator
 
 
 class Solution:
-    def isValidSudoku(self, board: List[List[str]]) -> bool:
+    def isValidSudoku(self, board: list[list[str]]) -> bool:
         N = 9
 
         def is_unique(numbers: Iterable[int]) -> bool:

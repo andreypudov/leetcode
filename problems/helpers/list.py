@@ -1,14 +1,12 @@
-from typing import List, Optional
-
 from problems.core.list import ListNode
 
 
 class ListHelper:
-    def make_list(self, array: List[int]) -> Optional[ListNode]:
+    def make_list(self, array: list[int]) -> ListNode | None:
         if len(array) == 0:
             return None
 
-        previous: Optional[ListNode] = None
+        previous: ListNode | None = None
 
         for index in range(len(array) - 1, -1, -1):
             element = array[index]
@@ -19,8 +17,8 @@ class ListHelper:
         return previous
 
     def make_list_with_cycle(
-        self, array: List[int], cycle_from_end_to: int
-    ) -> Optional[ListNode]:
+        self, array: list[int], cycle_from_end_to: int
+    ) -> ListNode | None:
         head = self.make_list(array)
         if not head:
             return None
@@ -41,17 +39,15 @@ class ListHelper:
 
         return head
 
-    def make_list2(self, array: List[List[int]]) -> List[Optional[ListNode]]:
-        result: List[Optional[ListNode]] = []
+    def make_list2(self, array: list[list[int]]) -> list[ListNode | None]:
+        result: list[ListNode | None] = []
 
         for element in array:
             result.append(self.make_list(element))
 
         return result
 
-    def compare_lists(
-        self, l1: Optional[ListNode], l2: Optional[ListNode]
-    ) -> bool:
+    def compare_lists(self, l1: ListNode | None, l2: ListNode | None) -> bool:
         while l1 and l2:
             if l1.val != l2.val:
                 return False
@@ -61,7 +57,7 @@ class ListHelper:
 
         return l1 == l2
 
-    def to_string(self, head: Optional[ListNode]) -> str:
+    def to_string(self, head: ListNode | None) -> str:
         result = ""
 
         while head:
@@ -70,14 +66,14 @@ class ListHelper:
 
         return result
 
-    def print_list(self, head: Optional[ListNode], end: str = "\n"):
+    def print_list(self, head: ListNode | None, end: str = "\n"):
         print("[", end=" ")
         while head:
             print(head.val, end=" ")
             head = head.next
         print("]", end=end)
 
-    def print_list2(self, lists: List[Optional[ListNode]]):
+    def print_list2(self, lists: list[ListNode | None]):
         if lists is None:
             print("[ ]")
             return

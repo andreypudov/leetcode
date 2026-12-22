@@ -1,5 +1,4 @@
 import unittest
-from typing import List
 
 from problems.helpers.list import ListHelper
 from problems.problem_206 import Solution as Solution1
@@ -22,7 +21,7 @@ class TestCase(unittest.TestCase):
             self.reverseList(solution, [], [])
 
     def reverseList(
-        self, solution: Solution, head: List[int], expected: List[int]
+        self, solution: Solution, head: list[int], expected: list[int]
     ):
         helper = ListHelper()
 

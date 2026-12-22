@@ -24,9 +24,7 @@
 #       maxWidth.
 #     - The input array words contains at least one word.
 
-from typing import List
-
 
 class Solution:
-    def fullJustify(self, words: List[str], maxWidth: int) -> List[str]:
+    def fullJustify(self, words: list[str], maxWidth: int) -> list[str]:
         raise NotImplementedError

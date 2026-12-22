@@ -12,9 +12,7 @@
 # otherwise return -1. If there exists a solution, it is guaranteed to be
 # unique.
 
-from typing import List
-
 
 class Solution:
-    def canCompleteCircuit(self, gas: List[int], cost: List[int]) -> int:
+    def canCompleteCircuit(self, gas: list[int], cost: list[int]) -> int:
         raise NotImplementedError

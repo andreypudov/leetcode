@@ -1,10 +1,8 @@
-from typing import List, Optional, Protocol
+from typing import Protocol
 
 from problems.core.list import ListNode
 
 
 class Solution(Protocol):
-    def mergeKLists(
-        self, lists: List[Optional[ListNode]]
-    ) -> Optional[ListNode]:
+    def mergeKLists(self, lists: list[ListNode | None]) -> ListNode | None:
         pass

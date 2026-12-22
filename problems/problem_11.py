@@ -11,11 +11,9 @@
 #
 # Notice that you may not slant the container.
 
-from typing import List
-
 
 class Solution:
-    def maxArea(self, height: List[int]) -> int:
+    def maxArea(self, height: list[int]) -> int:
         unique_height = set(height)
         sorted_height = sorted(unique_height)
 

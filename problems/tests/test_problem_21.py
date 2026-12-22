@@ -1,5 +1,4 @@
 import unittest
-from typing import List
 
 from problems.helpers.list import ListHelper
 from problems.problem_21 import Solution
@@ -16,7 +15,7 @@ class TestCase(unittest.TestCase):
         self.__mergeTwoLists([], [0], [0])
 
     def __mergeTwoLists(
-        self, l1: List[int], l2: List[int], expected: List[int]
+        self, l1: list[int], l2: list[int], expected: list[int]
     ):
         helper = ListHelper()
 

@@ -5,20 +5,17 @@
 #
 # Merge all the linked-lists into one sorted linked-list and return it.
 
-from typing import List, Optional
 
 from problems.core.list import ListNode
 
 
 class Solution:
-    def mergeKLists(
-        self, lists: List[Optional[ListNode]]
-    ) -> Optional[ListNode]:
+    def mergeKLists(self, lists: list[ListNode | None]) -> ListNode | None:
         elements = self.__make_sorted_list(lists)
 
         return self.__make_linked_list(elements)
 
-    def __make_sorted_list(self, lists: List[Optional[ListNode]]) -> List[int]:
+    def __make_sorted_list(self, lists: list[ListNode | None]) -> list[int]:
         unsorted_list = []
 
         if not lists:
@@ -33,7 +30,7 @@ class Solution:
 
         return sorted(unsorted_list)
 
-    def __make_linked_list(self, elements: List[int]) -> Optional[ListNode]:
+    def __make_linked_list(self, elements: list[int]) -> ListNode | None:
         head = None
         current = None
 

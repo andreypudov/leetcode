@@ -42,17 +42,15 @@
 # - intersectVal == listA[skipA] == listB[skipB] if listA and listB intersect.
 
 
-from typing import Optional
-
 from problems.core.list import ListNode
 
 
 class Solution:
     def getIntersectionNode(
         self, headA: ListNode, headB: ListNode
-    ) -> Optional[ListNode]:
-        node_a: Optional[ListNode]
-        node_b: Optional[ListNode]
+    ) -> ListNode | None:
+        node_a: ListNode | None
+        node_b: ListNode | None
         node_a, node_b = self.__truncate_same_length(headA, headB)
 
         while node_a and node_b:
@@ -85,7 +83,7 @@ class Solution:
         return head
 
     def __is_intersected(
-        self, head_a: Optional[ListNode], head_b: Optional[ListNode]
+        self, head_a: ListNode | None, head_b: ListNode | None
     ) -> bool:
         while head_a and head_b:
             if head_a.val == head_b.val:
@@ -96,7 +94,7 @@ class Solution:
 
         return head_a is None and head_b is None
 
-    def __get_list_length(self, head: Optional[ListNode]) -> int:
+    def __get_list_length(self, head: ListNode | None) -> int:
         length = 0
 
         while head:

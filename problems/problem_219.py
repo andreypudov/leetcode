@@ -4,9 +4,7 @@
 # distinct indices i and j in the array such that nums[i] == nums[j] and
 # abs(i - j) <= k.
 
-from typing import List
-
 
 class Solution:
-    def containsNearbyDuplicate(self, nums: List[int], k: int) -> bool:
+    def containsNearbyDuplicate(self, nums: list[int], k: int) -> bool:
         raise NotImplementedError

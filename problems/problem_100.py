@@ -6,13 +6,12 @@
 # Two binary trees are considered the same if they are structurally
 # identical, and the nodes have the same value.
 
-from typing import Optional
 
 from problems.core.tree import TreeNode
 
 
 class Solution:
-    def isSameTree(self, p: Optional[TreeNode], q: Optional[TreeNode]) -> bool:
+    def isSameTree(self, p: TreeNode | None, q: TreeNode | None) -> bool:
         if not p and not q:
             return True
         if not p or not q:

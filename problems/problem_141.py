@@ -10,13 +10,12 @@
 #
 # Return true if there is a cycle in the linked list. Otherwise, return false.
 
-from typing import Optional
 
 from problems.core.list import ListNode
 
 
 class Solution:
-    def hasCycle(self, head: Optional[ListNode]) -> bool:
+    def hasCycle(self, head: ListNode | None) -> bool:
         if head is None:
             return False
 

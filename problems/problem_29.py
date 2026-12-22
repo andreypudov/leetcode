@@ -19,11 +19,9 @@
 # - -2^31 <= dividend, divisor <= 2^31 - 1
 # - divisor != 0
 
-from typing import List, Optional, Tuple
-
 
 class Solution:
-    def divide(self, dividend: int, divisor: int) -> Optional[int]:
+    def divide(self, dividend: int, divisor: int) -> int | None:
         sign = -1 if (dividend < 0) ^ (divisor < 0) else 1
         dividend = self.__abs(dividend)
         divisor = self.__abs(divisor)
@@ -76,7 +74,7 @@ class Solution:
         return quantity
 
     def __get_max_pair(
-        self, stack: List[Tuple[int, int]], dividend: int
+        self, stack: list[tuple[int, int]], dividend: int
     ) -> tuple[int, int]:
         while stack:
             pair = stack.pop()

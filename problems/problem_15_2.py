@@ -6,11 +6,9 @@
 #
 # Notice that the solution set must not contain duplicate triplets.
 
-from typing import List, Tuple
-
 
 class Solution:
-    def threeSum(self, nums: List[int]) -> List[List[int]]:
+    def threeSum(self, nums: list[int]) -> list[list[int]]:
         result = set()
 
         nums.sort()
@@ -63,8 +61,8 @@ class Solution:
         return list(map(list, result))
 
     def __split(
-        self, nums: List[int]
-    ) -> Tuple[List[int], List[int], List[int]]:
+        self, nums: list[int]
+    ) -> tuple[list[int], list[int], list[int]]:
         negatives = []
         zeros = []
         positives = []

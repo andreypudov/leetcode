@@ -27,11 +27,9 @@
 #
 # Note that you do not need to return anything.
 
-from typing import List
-
 
 class Solution:
-    def gameOfLife(self, board: List[List[int]]) -> None:
+    def gameOfLife(self, board: list[list[int]]) -> None:
         """
         Do not return anything, modify board in-place instead.
         """

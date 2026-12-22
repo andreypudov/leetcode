@@ -24,8 +24,8 @@
 # - nums is a permutation of [1, 2, 3].
 
 
+from collections.abc import Callable
 from threading import Lock
-from typing import Callable
 
 
 class Foo:
@@ -35,18 +35,18 @@ class Foo:
         self.first_job_done.acquire()
         self.second_job_done.acquire()
 
-    def first(self, print_first: "Callable[[], None]") -> None:
+    def first(self, print_first: Callable[[], None]) -> None:
         # printFirst() outputs "first". Do not change or remove this line.
         print_first()
         self.first_job_done.release()
 
-    def second(self, print_second: "Callable[[], None]") -> None:
+    def second(self, print_second: Callable[[], None]) -> None:
         # printSecond() outputs "second". Do not change or remove this line.
         with self.first_job_done:
             print_second()
             self.second_job_done.release()
 
-    def third(self, print_third: "Callable[[], None]") -> None:
+    def third(self, print_third: Callable[[], None]) -> None:
         # printThird() outputs "third". Do not change or remove this line.
         with self.second_job_done:
             print_third()

@@ -13,7 +13,6 @@
 
 
 import math
-from typing import List
 
 
 class Solution:
@@ -30,7 +29,7 @@ class Solution:
 
         return number
 
-    def __get_reversed_digits(self, x: int) -> List[int]:
+    def __get_reversed_digits(self, x: int) -> list[int]:
         num_digits = math.floor(math.log10(abs(x))) + 1
         digit_list = [0] * num_digits
         current_pos = 0
@@ -45,7 +44,7 @@ class Solution:
 
         return digit_list
 
-    def __get_number(self, digit_list: List[int]) -> int:
+    def __get_number(self, digit_list: list[int]) -> int:
         number = 0
         pos = 1
 

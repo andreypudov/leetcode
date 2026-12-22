@@ -31,11 +31,9 @@
 #
 # If all assertions pass, then your solution will be accepted.
 
-from typing import List
-
 
 class Solution:
-    def removeElement(self, nums: List[int], val: int) -> int:
+    def removeElement(self, nums: list[int], val: int) -> int:
         current = 0
 
         for index in range(len(nums)):

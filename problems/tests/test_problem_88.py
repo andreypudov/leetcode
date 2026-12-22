@@ -1,5 +1,4 @@
 import unittest
-from typing import List
 
 from problems.problem_88 import Solution as Solution1
 from problems.problem_88_2 import Solution as Solution2
@@ -36,11 +35,11 @@ class TestCase(unittest.TestCase):
     def __merge(
         self,
         solution: Solution,
-        nums1: List[int],
+        nums1: list[int],
         m: int,
-        nums2: List[int],
+        nums2: list[int],
         n: int,
-        expected: List[int],
+        expected: list[int],
     ):
         solution.merge(nums1, m, nums2, n)
         self.assertEqual(nums1, expected)

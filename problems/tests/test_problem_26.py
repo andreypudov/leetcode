@@ -1,5 +1,4 @@
 import unittest
-from typing import List
 
 from problems.problem_26 import Solution
 
@@ -20,7 +19,7 @@ class TestCase(unittest.TestCase):
         self.__removeDuplicates([1, 2], [1, 2], 2)
 
     def __removeDuplicates(
-        self, nums: List[int], expected_nums: List[int], expected_k: int
+        self, nums: list[int], expected_nums: list[int], expected_k: int
     ) -> None:
         k = self.solution.removeDuplicates(nums)
 

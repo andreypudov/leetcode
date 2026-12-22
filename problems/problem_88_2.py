@@ -12,11 +12,9 @@
 # and the last n elements are set to 0 and should be ignored. nums2 has a
 # length of n.
 
-from typing import List
-
 
 class Solution:
-    def merge(self, nums1: List[int], m: int, nums2: List[int], n: int) -> None:
+    def merge(self, nums1: list[int], m: int, nums2: list[int], n: int) -> None:
         m -= 1
         n -= 1
         w = m + n + 1

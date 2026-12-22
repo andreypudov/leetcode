@@ -14,13 +14,11 @@
 #
 # Note: The elements in words are distinct.
 
-from typing import List
-
 
 class Solution:
     def getLongestSubsequence(
-        self, words: List[str], groups: List[int]
-    ) -> List[str]:
+        self, words: list[str], groups: list[int]
+    ) -> list[str]:
         prev_group = None
         answer = []
         for index, group in enumerate(groups):

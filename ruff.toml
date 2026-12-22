@@ -1,6 +1,9 @@
 # Shared Ruff configuration for direct CLI usage and editors.
 line-length = 80
+target-version = "py315"
 
 [lint]
 # E/W: pycodestyle, F: pyflakes (flake8 defaults), I: isort.
-select = ["E", "W", "F", "I"]
+# UP006/UP007/UP035/UP037/UP045: modern typing syntax (PEP 585/604/649) --
+# builtin generics, `X | None`, `collections.abc`, no quoted annotations.
+select = ["E", "W", "F", "I", "UP006", "UP007", "UP035", "UP037", "UP045"]

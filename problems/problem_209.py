@@ -4,9 +4,7 @@
 # return the minimal length of a whose sum is greater than or equal to target.
 # If there is no such subarray, return 0 instead.
 
-from typing import List
-
 
 class Solution:
-    def minSubArrayLen(self, target: int, nums: List[int]) -> int:
+    def minSubArrayLen(self, target: int, nums: list[int]) -> int:
         raise NotImplementedError

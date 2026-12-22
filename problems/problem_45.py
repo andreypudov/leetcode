@@ -13,9 +13,7 @@
 # Return the minimum number of jumps to reach index n - 1. The test cases are
 # generated such that you can reach index n - 1.
 
-from typing import List
-
 
 class Solution:
-    def jump(self, nums: List[int]) -> int:
+    def jump(self, nums: list[int]) -> int:
         raise NotImplementedError

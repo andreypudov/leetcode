@@ -15,11 +15,9 @@
 #     - Only the filled cells need to be validated according to the
 #       mentioned rules.
 
-from typing import List
-
 
 class Solution:
-    def isValidSudoku(self, board: List[List[str]]) -> bool:
+    def isValidSudoku(self, board: list[list[str]]) -> bool:
         GRID_SIZE: int = 9
         BLOCK_SIZE: int = 3
 

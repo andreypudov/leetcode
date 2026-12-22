@@ -31,11 +31,9 @@
 #
 # If all assertions pass, then your solution will be accepted.
 
-from typing import List
-
 
 class Solution:
-    def removeDuplicates(self, nums: List[int]) -> int:
+    def removeDuplicates(self, nums: list[int]) -> int:
         if len(nums) <= 1:
             return len(nums)
 

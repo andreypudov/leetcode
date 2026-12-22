@@ -3,11 +3,9 @@
 # Given an integer array nums, rotate the array to the right by k steps, where
 # k is non-negative.
 
-from typing import List
-
 
 class Solution:
-    def rotate(self, nums: List[int], k: int) -> None:
+    def rotate(self, nums: list[int], k: int) -> None:
         # [1, 2, 3, 4, 5] x 2
         #   s: 1, &t: 3  ::  [1, 2, 3, 4, 5] -> [1, 2, 1, 4, 5]  ::  m = 3
         #   s: m, &t: 5  ::  [1, 2, 1, 4, 5] -> [1, 2, 1, 4, 3]  ::  m = 5

@@ -14,9 +14,7 @@
 # Return an array of the starting indices of all the concatenated substrings in
 # s. You can return the answer in any order.
 
-from typing import List
-
 
 class Solution:
-    def findSubstring(self, s: str, words: List[str]) -> List[int]:
+    def findSubstring(self, s: str, words: list[str]) -> list[int]:
         raise NotImplementedError

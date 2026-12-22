@@ -17,9 +17,7 @@
 #     - The answer and all the intermediate calculations can be represented in
 #       a 32-bit integer.
 
-from typing import List
-
 
 class Solution:
-    def evalRPN(self, tokens: List[str]) -> int:
+    def evalRPN(self, tokens: list[str]) -> int:
         raise NotImplementedError

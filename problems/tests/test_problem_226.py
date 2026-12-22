@@ -1,5 +1,4 @@
 import unittest
-from typing import List, Optional
 
 from problems.helpers.tree import TreeHelper
 from problems.problem_226 import Solution
@@ -15,9 +14,7 @@ class TestCase(unittest.TestCase):
         self.__invertTree([2, 1, 3], [2, 3, 1])
         self.__invertTree([], [])
 
-    def __invertTree(
-        self, root: List[Optional[int]], expected: List[Optional[int]]
-    ):
+    def __invertTree(self, root: list[int | None], expected: list[int | None]):
         helper = TreeHelper()
 
         tree = helper.make_tree(root)

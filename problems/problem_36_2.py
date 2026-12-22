@@ -15,12 +15,10 @@
 #     - Only the filled cells need to be validated according to the
 #       mentioned rules.
 
-from typing import List
-
 
 class Solution:
-    def isValidSudoku(self, board: List[List[str]]) -> bool:
-        def is_valid_list(numbers: List[str]) -> bool:
+    def isValidSudoku(self, board: list[list[str]]) -> bool:
+        def is_valid_list(numbers: list[str]) -> bool:
             numbers_filtered = [n for n in numbers if n != "."]
             return len(set(numbers_filtered)) == len(numbers_filtered)
 

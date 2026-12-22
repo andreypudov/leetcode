@@ -9,11 +9,9 @@
 #
 # Find and return the maximum profit you can achieve.
 
-from typing import List
-
 
 class Solution:
-    def maxProfit(self, prices: List[int]) -> int:
+    def maxProfit(self, prices: list[int]) -> int:
         profit = 0
 
         for current, next_ in zip(prices, prices[1:]):

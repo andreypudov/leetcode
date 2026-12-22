@@ -1,5 +1,4 @@
 import unittest
-from typing import List
 
 from problems.problem_48 import Solution as Solution1
 from problems.problem_48_2 import Solution as Solution2
@@ -25,7 +24,7 @@ class TestCase(unittest.TestCase):
             )
 
     def __rotate(
-        self, solution, matrix: List[List[int]], expected: List[List[int]]
+        self, solution, matrix: list[list[int]], expected: list[list[int]]
     ):
         solution.rotate(matrix)
         self.assertEqual(matrix, expected)

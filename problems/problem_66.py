@@ -7,11 +7,9 @@
 #
 # Increment the large integer by one and return the resulting array of digits.
 
-from typing import List
-
 
 class Solution:
-    def plusOne(self, digits: List[int]) -> List[int]:
+    def plusOne(self, digits: list[int]) -> list[int]:
         reminder = 1
 
         for i in range(len(digits) - 1, -1, -1):

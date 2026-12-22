@@ -1,5 +1,4 @@
 import unittest
-from typing import List
 
 from problems.helpers.list import ListHelper
 from problems.problem_141 import Solution
@@ -51,7 +50,7 @@ class TestCase(unittest.TestCase):
             )
         )
 
-    def hasCycle(self, head: List[int], pos: int):
+    def hasCycle(self, head: list[int], pos: int):
         helper = ListHelper()
 
         linked_list = helper.make_list_with_cycle(head, pos)

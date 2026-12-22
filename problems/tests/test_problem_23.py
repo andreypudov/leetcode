@@ -1,5 +1,4 @@
 import unittest
-from typing import List
 
 from problems.helpers.list import ListHelper
 from problems.problem_23 import Solution as Solution1
@@ -27,8 +26,8 @@ class TestCase(unittest.TestCase):
     def __merge_k_lists(
         self,
         solution: Solution,
-        lists: List[List[int]],
-        expected: List[int],
+        lists: list[list[int]],
+        expected: list[int],
     ):
         helper = ListHelper()
 

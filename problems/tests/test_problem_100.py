@@ -1,5 +1,4 @@
 import unittest
-from typing import List, Optional
 
 from problems.helpers.tree import TreeHelper
 from problems.problem_100 import Solution
@@ -14,7 +13,7 @@ class TestCase(unittest.TestCase):
         self.assertTrue(self.__isSameTree([1, 2, 3], [1, 2, 3]))
         self.assertFalse(self.__isSameTree([1, 2], [1, None, 2]))
 
-    def __isSameTree(self, p: List[Optional[int]], q: List[Optional[int]]):
+    def __isSameTree(self, p: list[int | None], q: list[int | None]):
         helper = TreeHelper()
 
         tree_p = helper.make_tree(p)

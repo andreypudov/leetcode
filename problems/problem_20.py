@@ -9,11 +9,9 @@
 # - Open brackets must be closed in the correct order.
 # - Every close bracket has a corresponding open bracket of the same type.
 
-from typing import Optional
-
 
 class Solution:
-    def _isMatchingBracket(self, previous: Optional[str], current: str) -> bool:
+    def _isMatchingBracket(self, previous: str | None, current: str) -> bool:
         return (
             (previous == "(" and current == ")")
             or (previous == "{" and current == "}")

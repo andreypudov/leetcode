@@ -7,11 +7,9 @@
 #
 # You may assume that each input would have exactly one solution.
 
-from typing import List
-
 
 class Solution:
-    def threeSumClosest(self, nums: List[int], target: int) -> int:
+    def threeSumClosest(self, nums: list[int], target: int) -> int:
         nums.sort()
 
         return self.__k_sum_closest(nums, 3, target)

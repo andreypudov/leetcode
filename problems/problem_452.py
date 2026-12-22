@@ -15,9 +15,7 @@
 # Given the array points, return the minimum number of arrows that must be shot
 # to burst all balloons.
 
-from typing import List
-
 
 class Solution:
-    def findMinArrowShots(self, points: List[List[int]]) -> int:
+    def findMinArrowShots(self, points: list[list[int]]) -> int:
         raise NotImplementedError

@@ -19,10 +19,9 @@
 #
 # The result format is in the following example.
 
-from typing import List
 
 import pandas as pd
 
 
-def getDataframeSize(players: pd.DataFrame) -> List[int]:
+def getDataframeSize(players: pd.DataFrame) -> list[int]:
     return list(players.shape)

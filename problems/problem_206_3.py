@@ -8,13 +8,12 @@
 # - The number of nodes in the list is the range [0, 5000].
 # - -5000 <= Node.val <= 5000
 
-from typing import Optional
 
 from problems.core.list import ListNode
 
 
 class Solution:
-    def reverseList(self, head: Optional[ListNode]) -> Optional[ListNode]:
+    def reverseList(self, head: ListNode | None) -> ListNode | None:
         if not head:
             return None
 

@@ -5,15 +5,12 @@
 #
 # Merge all the linked-lists into one sorted linked-list and return it.
 
-from typing import List, Optional
 
 from problems.core.list import ListNode
 
 
 class Solution:
-    def mergeKLists(
-        self, lists: List[Optional[ListNode]]
-    ) -> Optional[ListNode]:
+    def mergeKLists(self, lists: list[ListNode | None]) -> ListNode | None:
         head = None
         current = None
 

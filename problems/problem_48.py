@@ -7,11 +7,9 @@
 # input 2D matrix directly. DO NOT allocate another 2D matrix and do the
 # rotation.
 
-from typing import List
-
 
 class Solution:
-    def rotate(self, matrix: List[List[int]]) -> None:
+    def rotate(self, matrix: list[list[int]]) -> None:
         """
         Do not return anything, modify matrix in-place instead.
         """

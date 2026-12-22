@@ -14,15 +14,13 @@
 #   leading zeros.
 
 
-from typing import Optional
-
 from problems.core.list import ListNode
 
 
 class Solution:
     def addTwoNumbers(
-        self, l1: Optional[ListNode], l2: Optional[ListNode]
-    ) -> Optional[ListNode]:
+        self, l1: ListNode | None, l2: ListNode | None
+    ) -> ListNode | None:
         result = ListNode(0)
         result_tail = result
         carry = 0

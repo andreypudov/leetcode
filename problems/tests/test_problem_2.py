@@ -1,5 +1,4 @@
 import unittest
-from typing import List
 
 from problems.helpers.list import ListHelper
 from problems.problem_2 import Solution
@@ -18,7 +17,7 @@ class TestCase(unittest.TestCase):
         )
 
     def __add_two_numbers(
-        self, l1: List[int], l2: List[int], expected: List[int]
+        self, l1: list[int], l2: list[int], expected: list[int]
     ):
         helper = ListHelper()
 

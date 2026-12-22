@@ -7,11 +7,9 @@
 # input 2D matrix directly. DO NOT allocate another 2D matrix and do the
 # rotation.
 
-from typing import List
-
 
 class Solution:
-    def rotate(self, matrix: List[List[int]]) -> None:
+    def rotate(self, matrix: list[list[int]]) -> None:
         """
         Do not return anything, modify matrix in-place instead.
         """
@@ -19,7 +17,7 @@ class Solution:
         self.__transpose(matrix)
         self.__reverse(matrix)
 
-    def __transpose(self, matrix: List[List[int]]):
+    def __transpose(self, matrix: list[list[int]]):
         # we assume matrix is NxN
         rows = len(matrix)
 
@@ -29,7 +27,7 @@ class Solution:
                 matrix[row][column] = matrix[column][row]
                 matrix[column][row] = buffer
 
-    def __reverse(self, matrix: List[List[int]]):
+    def __reverse(self, matrix: list[list[int]]):
         rows = len(matrix)
 
         for row in range(0, rows):

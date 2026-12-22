@@ -1,5 +1,4 @@
 import unittest
-from typing import List
 
 from problems.problem_27 import Solution
 
@@ -19,9 +18,9 @@ class TestCase(unittest.TestCase):
 
     def __removeElement(
         self,
-        nums: List[int],
+        nums: list[int],
         val: int,
-        expected_nums: List[int],
+        expected_nums: list[int],
         expected_k: int,
     ) -> None:
         k = self.solution.removeElement(nums, val)

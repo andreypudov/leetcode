@@ -12,9 +12,7 @@
 # Return the minimum number of candies you need to have to distribute the
 # candies to the children.
 
-from typing import List
-
 
 class Solution:
-    def candy(self, ratings: List[int]) -> int:
+    def candy(self, ratings: list[int]) -> int:
         raise NotImplementedError

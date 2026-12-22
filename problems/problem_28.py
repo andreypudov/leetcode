@@ -3,8 +3,6 @@
 # Given two strings needle and haystack, return the index of the first
 # occurrence of needle in haystack, or -1 if needle is not part of haystack.
 
-from typing import Dict
-
 
 class Solution:
     #
@@ -21,7 +19,7 @@ class Solution:
 
         return self.__find_first(haystack, needle, shift_table)
 
-    def __make_shift_table(self, needle: str) -> Dict[str, int]:
+    def __make_shift_table(self, needle: str) -> dict[str, int]:
         length = len(needle)
         shift_table = {character: length for character in set(needle)}
 
@@ -31,7 +29,7 @@ class Solution:
         return shift_table
 
     def __find_first(
-        self, haystack: str, needle: str, shift_table: Dict[str, int]
+        self, haystack: str, needle: str, shift_table: dict[str, int]
     ) -> int:
         haystack_length = len(haystack)
         needle_length = len(needle)
